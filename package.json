@@ -1,0 +1,16 @@
+{
+  "name": "self-healing-bdd-playwright",
+  "private": true,
+  "scripts": {
+    "pw:install": "playwright install",
+    "test:bdd": "cucumber-js --config cucumber.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@types/node": "^20.11.30",
+    "playwright": "^1.52.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}

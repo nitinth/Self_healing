@@ -1,0 +1,85 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "self-healing-locators;falls-back-to-an-alternative-selector-when-primary-breaks",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Falls back to an alternative selector when primary breaks",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 433312100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the inline demo page",
+            "match": {
+              "location": "src\\steps\\demo.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 41448299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I click the submit button",
+            "match": {
+              "location": "src\\steps\\demo.steps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1579333899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "the status should be \"clicked\"",
+            "match": {
+              "location": "src\\steps\\demo.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13274000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 163027100
+            },
+            "embeddings": [
+              {
+                "data": "WwogIHsKICAgICJrZXkiOiAiRGVtb1BhZ2Uuc3VibWl0QnV0dG9uIiwKICAgICJ1c2VkIjogewogICAgICAia2luZCI6ICJ0ZXN0SWQiLAogICAgICAidmFsdWUiOiAic3VibWl0LXYyIgogICAgfSwKICAgICJwcmltYXJ5IjogewogICAgICAia2luZCI6ICJ0ZXN0SWQiLAogICAgICAidmFsdWUiOiAic3VibWl0LXYxIgogICAgfSwKICAgICJhdHRlbXB0cyI6IFsKICAgICAgewogICAgICAgICJzcGVjIjogewogICAgICAgICAgImtpbmQiOiAidGVzdElkIiwKICAgICAgICAgICJ2YWx1ZSI6ICJzdWJtaXQtdjEiCiAgICAgICAgfSwKICAgICAgICAib2siOiBmYWxzZSwKICAgICAgICAiZXJyb3IiOiAibG9jYXRvci53YWl0Rm9yOiBUaW1lb3V0IDE1MDBtcyBleGNlZWRlZC5cbkNhbGwgbG9nOlxuXHUwMDFiWzJtICAtIHdhaXRpbmcgZm9yIGdldEJ5VGVzdElkKCdzdWJtaXQtdjEnKS5maXJzdCgpXHUwMDFiWzIybVxuIgogICAgICB9LAogICAgICB7CiAgICAgICAgInNwZWMiOiB7CiAgICAgICAgICAia2luZCI6ICJ0ZXN0SWQiLAogICAgICAgICAgInZhbHVlIjogInN1Ym1pdC12MiIKICAgICAgICB9LAogICAgICAgICJvayI6IHRydWUKICAgICAgfQogICAgXQogIH0KXQ==",
+                "mime_type": "application/json"
+              }
+            ]
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "self-healing-locators",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Self-healing locators",
+    "tags": [],
+    "uri": "features\\demo.feature"
+  }
+]
